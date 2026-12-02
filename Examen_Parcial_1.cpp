@@ -1,6 +1,6 @@
 / INFORMATICA II
 // Examen Parcial Nro.1 - 27-05-26 
-// PISSINATTO, ALEJANDRO 
+// PISSINATTO, ALEJANDRO  
 // Leg. 54178
 // C++
 //
